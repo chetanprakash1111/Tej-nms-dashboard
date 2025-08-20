@@ -1,0 +1,30 @@
+[
+    {
+      "id": "NE001",
+      "name": "Core Router - Mumbai",
+      "status": "Active",
+      "alarms": 3,
+      "uptime": "99.98%",
+      "location": "Mumbai",
+      "type": "Router"
+    },
+    {
+      "id": "NE002",
+      "name": "Switch - Delhi",
+      "status": "Down",
+      "alarms": 5,
+      "uptime": "97.45%",
+      "location": "Delhi",
+      "type": "Switch"
+    },
+    {
+      "id": "NE003",
+      "name": "Aggregator - Bangalore",
+      "status": "Maintenance",
+      "alarms": 1,
+      "uptime": "99.10%",
+      "location": "Bangalore",
+      "type": "Aggregator"
+    }
+  ]
+  
